@@ -1,0 +1,93 @@
+{
+  "name": "new-year-resolution-retention",
+  "title": "New Year's Resolution Retention (Skoove, 2021-2024)",
+  "description": "How the month you start a habit predicts whether you keep it. Six-month retention of 1.1M Skoove piano learners by start month (2021-2024), plus cross-country New Year's resolution statistics.",
+  "homepage": "https://www.skoove.com/blog/de/klavier-neujahrsvorsaetze/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Skoove (1,137,446 anonymized users, 2021-2024)"
+    },
+    {
+      "title": "Statista"
+    },
+    {
+      "title": "YouGov"
+    },
+    {
+      "title": "Pew Research"
+    },
+    {
+      "title": "NIH (Fresh Start Effect)"
+    },
+    {
+      "title": "Skoove & DataPulse Research",
+      "path": "https://www.skoove.com/blog/de/klavier-neujahrsvorsaetze/"
+    }
+  ],
+  "keywords": [
+    "habits",
+    "retention",
+    "new-year-resolution",
+    "behavioral-science",
+    "learning",
+    "music",
+    "open-data"
+  ],
+  "resources": [
+    {
+      "name": "resolution-stats-by-country",
+      "path": "data/resolution_stats_by_country.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "metric",
+            "type": "string"
+          },
+          {
+            "name": "value_percent",
+            "type": "integer"
+          },
+          {
+            "name": "country",
+            "type": "string"
+          },
+          {
+            "name": "source",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "retention-by-start-month",
+      "path": "data/retention_by_start_month.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "start_month",
+            "type": "string"
+          },
+          {
+            "name": "six_month_retention_vs_average_pct",
+            "type": "integer"
+          },
+          {
+            "name": "note",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}
